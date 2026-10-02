@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dhanyashree N | AI/ML and Data Analytics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#F4F7FA;--ink:#14213D;--muted:#52607A;--line:#D3DBE6;--accent:#0E7C86;--hl:#F2C14E;--panel:#FFFFFF;
+  --display:"Bricolage Grotesque","Trebuchet MS",Arial,sans-serif;
+  --text:"IBM Plex Sans","Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1A2B;--ink:#E8EEF7;--muted:#9AA9C2;--line:#27364F;--accent:#4FC3CC;--hl:#F2C14E;--panel:#16243A}}
+:root[data-theme="dark"]{--bg:#0F1A2B;--ink:#E8EEF7;--muted:#9AA9C2;--line:#27364F;--accent:#4FC3CC;--hl:#F2C14E;--panel:#16243A}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--text)}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--hl);outline-offset:3px;border-radius:3px}
+.wrap{max-width:900px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:20px;align-items:center;overflow-x:auto;height:50px;white-space:nowrap}
+nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{color:var(--ink)}
+nav b{font-family:var(--display);color:var(--ink);margin-right:auto;font-size:17px}
+header{padding:64px 0 28px;position:relative}
+h1{font:700 clamp(2.6rem,8vw,4.6rem)/1.02 var(--display);margin:0 0 14px;letter-spacing:-.02em}
+.tag{font:500 clamp(1.15rem,2.6vw,1.45rem)/1.4 var(--display);color:var(--muted);max-width:30em;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:500;border-radius:6px}
+.btn.main{background:var(--hl);border-color:var(--hl);color:#14213D}
+.btn:hover{border-color:var(--accent)}
+#wave{display:block;width:100%;height:110px;margin-top:34px}
+#wave path{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round}
+@media (prefers-reduced-motion:no-preference){#wave path{stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 2.6s ease-out forwards}}
+@keyframes draw{to{stroke-dashoffset:0}}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font:700 1.75rem/1.2 var(--display);margin:0 0 20px}
+h3{font:700 1.2rem/1.3 var(--display);margin:0}
+p{margin:0 0 12px}
+.about{max-width:38em}
+.facts{display:flex;flex-wrap:wrap;gap:12px 36px;margin:22px 0 0;padding:0;list-style:none}
+.facts li{font-size:15px;color:var(--muted)}
+.facts strong{display:block;font:700 1.5rem/1.2 var(--display);color:var(--ink)}
+.job{display:grid;grid-template-columns:150px 1fr;gap:6px 24px;padding:0 0 26px;margin-bottom:26px;border-bottom:1px dashed var(--line)}
+.job:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.when{color:var(--muted);font-size:15px;padding-top:3px}
+.role{color:var(--muted);margin:2px 0 10px}
+ul{margin:0;padding-left:20px}
+li{margin-bottom:6px}
+.proj{padding:22px 0;border-bottom:1px solid var(--line)}
+.proj:first-of-type{padding-top:0}
+.stack{color:var(--muted);font-size:15px;margin:2px 0 10px}
+.src{display:inline-block;margin-top:8px;font-weight:500}
+.skills{display:grid;grid-template-columns:200px 1fr;gap:10px 24px;margin:0}
+.skills dt{font-weight:500}
+.skills dd{margin:0;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+@media (max-width:640px){
+  body{font-size:16px}
+  .job,.skills,.two{grid-template-columns:1fr}
+  header{padding-top:40px}
+}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="wrap">
+  <b>Dhanyashree N</b>
+  <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</div></nav>
+
+<main class="wrap">
+<header>
+  <h1>Dhanyashree N</h1>
+  <p class="tag">I turn unstructured data into decisions, using NLP, LLMs and machine learning.</p>
+  <div class="btns">
+    <a class="btn main" href="mailto:dhanyashree573@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/dhanyashree-n-0b2b72294/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/dhanyaa07" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <svg id="wave" viewBox="0 0 900 110" preserveAspectRatio="none" role="img" aria-label="Decorative vibration signal waveform"><path id="wp" d=""/></svg>
+</header>
+
+<section id="about">
+  <h2>About</h2>
+  <div class="about">
+    <p>I'm a final-year B.E. student in Robotics and Artificial Intelligence at Bangalore Institute of Technology. I have interned at Bosch India and Bharat Electronics Limited, building document-analytics and summarization systems.</p>
+    <p>I'm looking for an AI/ML and Data Analytics role where I can turn messy data into clear, usable insight.</p>
+  </div>
+  <ul class="facts" aria-label="Key facts">
+    <li><strong>8.54</strong>CGPA, B.E. (2023 to 2027)</li>
+    <li><strong>200+</strong>PDF reports processed at Bosch</li>
+    <li><strong>20 years</strong>of vibration data structured</li>
+    <li><strong>~93%</strong>machine-condition accuracy</li>
+  </ul>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="job">
+    <div class="when">Feb 2026 to Apr 2026<br>Bengaluru</div>
+    <div>
+      <h3>Bosch India</h3>
+      <p class="role">Application AI and Data Engineer Intern</p>
+      <ul>
+        <li>Extracted vibration data from 200+ PDF reports, converting 20 years of unstructured records into a structured, searchable repository in a Streamlit application (IPO project).</li>
+        <li>Integrated an LLM chatbot with the extraction pipeline so users can upload documents, store data and query it in natural language.</li>
+      </ul>
+      <a class="src" href="https://github.com/dhanyaa07/INTELLIGENT-APPLICATION-FOR-DATA-DRIVEN-DECISION-MAKING" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when">Jul 2025 to Aug 2025<br>Bengaluru</div>
+    <div>
+      <h3>Bharat Electronics Limited (BEL)</h3>
+      <p class="role">AI/ML Engineer Intern, Software SBU</p>
+      <ul>
+        <li>Researched and compared BART, Pegasus, LED, T5 and GenAI-based summarizers for abstractive summarization of defence documents, evaluating summary quality, context retention and long-document handling.</li>
+        <li>Developed a document summarization system for defence personnel based on the comparative findings.</li>
+      </ul>
+      <a class="src" href="https://github.com/dhanyaa07/text-summarization" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <article class="proj">
+    <h3>Sensor Analytics using ROS-Based Agentic Digital Twin</h3>
+    <p class="stack">ROS2, Gazebo, Python, Machine Learning</p>
+    <ul>
+      <li>Developed a ROS2-Gazebo digital twin for machine monitoring and predictive maintenance using simulated sensor data.</li>
+      <li>Trained a Random Forest classifier on sensor data to identify machine conditions, achieving ~93% accuracy.</li>
+    </ul>
+  </article>
+  <article class="proj">
+    <h3>Focus Buddy: Emotion-Aware Support Platform for Children</h3>
+    <p class="stack">Node.js, JavaScript, Face-API.js, SQLite, HTML</p>
+    <ul>
+      <li>Built an AI platform for children aged 5 to 12 with ADHD screening, cognitive games, CBT activities, emotion detection, a parent and psychiatrist login, and weekly reports.</li>
+      <li>Co-designed features with a child psychiatrist and tested the platform with government-school children and patients.</li>
+    </ul>
+    <a class="src" href="https://github.com/dhanyaa07/FOCUS-BUDDY" target="_blank" rel="noopener">View on GitHub</a>
+  </article>
+  <article class="proj">
+    <h3>CloudSpend: AI-Powered Expense Tracker</h3>
+    <p class="stack">Streamlit, React, Firebase, LLM, Data Visualization</p>
+    <ul>
+      <li>Developed a cloud-based expense platform with authentication, budgeting, categorization, spending alerts and interactive dashboards.</li>
+      <li>Integrated an LLM assistant with Firebase to deliver personalized spending insights and financial recommendations.</li>
+    </ul>
+    <a class="src" href="https://github.com/dhanyaa07/CloudSpend-Expense-Tracker" target="_blank" rel="noopener">View on GitHub</a>
+  </article>
+  <article class="proj">
+    <h3>Brain Tumor Detection using CNN</h3>
+    <p class="stack">Python, TensorFlow, CNN, Medical Imaging</p>
+    <ul>
+      <li>Built a CNN classifier for brain-tumor detection from medical images, applying preprocessing and data augmentation to improve model performance.</li>
+    </ul>
+    <a class="src" href="https://github.com/dhanyaa07/brain-tumor" target="_blank" rel="noopener">View on GitHub</a>
+  </article>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Programming and databases</dt><dd>Python, SQL (MySQL, Oracle SQL), C, JavaScript, HTML</dd>
+    <dt>AI and machine learning</dt><dd>Machine Learning, Deep Learning, NLP, LLMs, Transformers, Prompt Engineering, Agentic AI, CNN</dd>
+    <dt>ML libraries</dt><dd>scikit-learn, TensorFlow, PyTorch</dd>
+    <dt>Data analytics and BI</dt><dd>Tableau, Power BI, Data Cleaning, Data Visualization, Statistics</dd>
+    <dt>Tools and platforms</dt><dd>Streamlit, Git, GitHub, VS Code, AWS, Firebase, Copilot Studio, ROS2, Gazebo</dd>
+    <dt>Languages</dt><dd>English, Kannada, Hindi, German</dd>
+  </dl>
+</section>
+
+<section id="more">
+  <div class="two">
+    <div>
+      <h2>Certifications</h2>
+      <ul>
+        <li>Data Analytics Job Simulation, Deloitte Australia</li>
+        <li>Artificial Intelligence Foundations, IBM</li>
+        <li>Machine Learning A-Z, Udemy</li>
+        <li>Python, Udemy</li>
+        <li>AI and Machine Learning Workshop, Pravega, IISc</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Achievements and leadership</h2>
+      <ul>
+        <li>State 6th Rank in SSLC (98.72%).</li>
+        <li>4th Rank in the National-Level Mathematics and Kannada Olympiad.</li>
+        <li>Head, Student Welfare and Skill Development, RoboCell, BIT.</li>
+        <li>Social Media Coordinator, Dept. of Robotics and AI and RoboCell, BIT.</li>
+        <li>Director, Area of Focus, Rotaract Club of Golden Rock.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Open to AI/ML and Data Analytics roles. The fastest way to reach me is email.</p>
+  <div class="btns">
+    <a class="btn main" href="mailto:dhanyashree573@gmail.com">dhanyashree573@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/dhanyashree-n-0b2b72294/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/dhanyaa07" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Dhanyashree N, Bengaluru</div></footer>
+
+<script>
+(function(){
+  var pts=[],w=900,mid=55;
+  for(var x=0;x<=w;x+=6){
+    var env=0.35+0.65*Math.sin(x/w*Math.PI);
+    var y=mid+env*(22*Math.sin(x*0.09)+11*Math.sin(x*0.23+1)+5*Math.sin(x*0.61));
+    pts.push((x?"L":"M")+x+" "+y.toFixed(1));
+  }
+  document.getElementById("wp").setAttribute("d",pts.join(" "));
+})();
+</script>
+</body>
+</html>
