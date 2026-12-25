@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B0D0F" />
+  <title>Dhanyashree N — AI/ML Engineer · Data · LLMs · Intelligent Systems</title>
+  <meta name="description" content="Dhanyashree N — AI/ML Engineer, Data Enthusiast and LLM Developer. B.E. Robotics & Artificial Intelligence, Bangalore Institute of Technology. I build intelligent systems, experiment with AI, and turn complex ideas into useful products." />
+  <meta name="keywords" content="Dhanyashree N, AI/ML Engineer, LLM Developer, RAG, Machine Learning, Robotics, Data Analytics, Bangalore" />
+  <meta name="author" content="Dhanyashree N" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dhanyashree N — AI/ML Engineer · Data · LLMs · Intelligent Systems" />
+  <meta property="og:description" content="I build intelligent systems, experiment with AI, and turn complex ideas into useful products." />
+  <meta property="og:locale" content="en_IN" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B0D0F'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23C7FF4D'/%3E%3Ccircle cx='7' cy='8' r='2.5' fill='%23B9A4FF'/%3E%3Ccircle cx='25' cy='9' r='2.5' fill='%23B9A4FF'/%3E%3Ccircle cx='8' cy='24' r='2.5' fill='%23B9A4FF'/%3E%3Ccircle cx='24' cy='23' r='2.5' fill='%23B9A4FF'/%3E%3Cpath d='M16 16 7 8M16 16 25 9M16 16 8 24M16 16 24 23' stroke='%23C7FF4D' stroke-width='1.1' opacity='.55'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=kvEqsdYo5pN6U2E6RS8QQ28Vdj5N-9TBJtdrvljWlNZY0RhWdOYqwKZH17DjqvQts1Ta-i7hAj_VbcUgMyd5UUU_dOkKcCUkYk8S0HkMW5_yNCck-F4cf_zDS3Z6HT047gPWlo0GLM63ZgGKAG_1Sw" charset="UTF-8"></script><script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dhanyashree N",
+    "jobTitle": "AI/ML Engineer",
+    "headline": "AI/ML Engineer · Data Enthusiast · LLM Developer",
+    "description": "AI/ML Engineer, Data Enthusiast and LLM Developer. B.E. Robotics and Artificial Intelligence at Bangalore Institute of Technology.",
+    "email": "dhanyashree573@gmail.com",
+    "url": "#",
+    "sameAs": [
+      "https://github.com/dhanyaa07",
+      "https://www.linkedin.com/in/dhanyashree-n-0b2b72294/"
+    ],
+    "education": {
+      "@type": "EducationalOccupationalCredential",
+      "name": "B.E. Robotics and Artificial Intelligence",
+      "institution": "Bangalore Institute of Technology",
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "8.53" }
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ================= LOADER ================= -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__core">
+      <div class="loader__nodes" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="loader__line"><i></i></div>
+      <div class="loader__text"><span class="mono">INITIALIZING NEURAL CORE</span><b id="loaderPct">00</b></div>
+    </div>
+  </div>
+
+  <!-- ================= BACKGROUND LAYERS ================= -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--lime" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--lav" aria-hidden="true"></div>
+  <div class="bg-grain" aria-hidden="true"></div>
+
+  <!-- ================= SCROLL PROGRESS ================= -->
+  <div class="scroll-progress" aria-hidden="true"><i id="scrollBar"></i></div>
+
+  <!-- ================= CUSTOM CURSOR ================= -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring" id="cursorRing"></div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__logo" data-cursor="link">
+        <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="4" fill="var(--lime)"/>
+          <circle cx="7" cy="8" r="2.4" fill="var(--lav)"/>
+          <circle cx="25" cy="9" r="2.4" fill="var(--lav)"/>
+          <circle cx="8" cy="24" r="2.4" fill="var(--lav)"/>
+          <circle cx="24" cy="23" r="2.4" fill="var(--lav)"/>
+          <path d="M16 16 7 8M16 16 25 9M16 16 8 24M16 16 24 23" stroke="var(--lime)" stroke-width="1.1" opacity=".5"/>
+        </svg>
+        <span class="mono">dhanyashree<em>.</em>n</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about" data-cursor="link">About</a>
+        <a href="#skills" data-cursor="link">Skills</a>
+        <a href="#projects" data-cursor="link">Projects</a>
+        <a href="#experience" data-cursor="link">Experience</a>
+        <a href="#research" data-cursor="link">Research</a>
+        <a href="#contact" data-cursor="link">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="btn btn--ghost btn--sm magnetic" href="assets/resume.pdf" download data-cursor="link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+          Resume
+        </a>
+        <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MOBILE MENU ================= -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#about"><b class="mono">01</b> About</a>
+      <a href="#skills"><b class="mono">02</b> Skills</a>
+      <a href="#projects"><b class="mono">03</b> Projects</a>
+      <a href="#experience"><b class="mono">04</b> Experience</a>
+      <a href="#research"><b class="mono">05</b> Research</a>
+      <a href="#contact"><b class="mono">06</b> Contact</a>
+      <a class="btn btn--solid magnetic" href="assets/resume.pdf" download>Download Resume</a>
+    </nav>
+  </div>
+
+  <main id="main">
+
+    <!-- ============= HERO ============= -->
+    <section class="hero" id="top">
+      <canvas class="hero__canvas" id="neural" aria-hidden="true"></canvas>
+
+      <div class="hero__inner">
+        <div class="hero__top">
+          <span class="pill pill--live" data-reveal>
+            <i class="dot"></i> AVAILABLE FOR AI/ML OPPORTUNITIES
+          </span>
+          <span class="hero__loc mono" data-reveal>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.3-7-11a7 7 0 1 1 14 0c0 4.7-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            Bengaluru, India
+          </span>
+        </div>
+
+        <h1 class="hero__title" data-reveal>
+          <span class="line">Building <span class="hl">Intelligence</span>.</span>
+          <span class="line">One <span class="hl">Experiment</span> at a Time.</span>
+        </h1>
+
+        <p class="hero__sub" data-reveal>
+          Hey, I'm Dhanyashree — an AI/ML enthusiast exploring machine learning, intelligent systems,
+          data, and the world of LLMs.
+        </p>
+
+        <div class="hero__role mono" data-reveal>
+          <span class="hero__role-prefix">role ▸</span>
+          <span id="typed" class="hero__role-typed"></span><span class="caret">_</span>
+        </div>
+
+        <div class="hero__status" data-reveal>
+          <span class="status-chip"><i class="dot lime"></i> Final-year RAI undergraduate</span>
+          <span class="status-chip status-chip--ghost">B.E. · Robotics &amp; AI · BIT</span>
+        </div>
+
+        <div class="hero__cta" data-reveal>
+          <a class="btn btn--solid btn--lg magnetic" href="#projects" data-cursor="link">
+            View Projects
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--ghost btn--lg magnetic" href="#contact" data-cursor="link">Let's Connect</a>
+          <a class="btn btn--line btn--lg magnetic" href="assets/resume.pdf" download data-cursor="link">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+            Download Resume
+          </a>
+        </div>
+
+        <div class="hero__socials" data-reveal>
+          <a href="https://github.com/dhanyaa07" target="_blank" rel="noopener" class="soc" data-cursor="link" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/dhanyashree-n-0b2b72294/" target="_blank" rel="noopener" class="soc" data-cursor="link" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.74v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.76V1.74C24 .78 23.2 0 22.22 0Z"/></svg>
+          </a>
+        </div>
+
+        <!-- tagline strip -->
+        <div class="tagline" data-reveal>
+          <p class="tagline__big">Curious by nature. <span class="hl">Intelligent</span> by design.</p>
+          <p class="tagline__mono mono">AI / ML Engineer · Data · LLMs · Intelligent Systems</p>
+          <p class="tagline__name mono">DHANYASHREE N</p>
+        </div>
+      </div>
+
+      <div class="hero__scroll mono" aria-hidden="true">
+        <span>scroll</span><i></i>
+      </div>
+    </section>
+
+    <!-- ============= MARQUEE ============= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>AI / ML</span><i>✦</i><span>LLMs</span><i>✦</i><span>RAG</span><i>✦</i><span>DATA</span><i>✦</i><span>ROBOTICS</span><i>✦</i><span>INTELLIGENT SYSTEMS</span><i>✦</i>
+        <span>AI / ML</span><i>✦</i><span>LLMs</span><i>✦</i><span>RAG</span><i>✦</i><span>DATA</span><i>✦</i><span>ROBOTICS</span><i>✦</i><span>INTELLIGENT SYSTEMS</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============= ABOUT ============= -->
+    <section class="section" id="about">
+      <div class="section__head">
+        <span class="eyebrow mono" data-reveal>// 01 — about_me</span>
+        <h2 class="section__title" data-reveal>Curiosity → Code → <span class="hl">Intelligence</span>.</h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__lead" data-reveal>
+          <p>
+            I'm a final-year <strong>B.E. Robotics &amp; Artificial Intelligence</strong> student at
+            Bangalore Institute of Technology with a <strong>CGPA of 8.53</strong> — happiest when
+            a messy problem meets a model, a dataset, and a deadline.
+          </p>
+          <p>
+            I build intelligent systems, experiment with AI, and turn complex ideas into useful products —
+            from LLM-powered RAG pipelines and observability tooling, to deep-learning classifiers,
+            data-analytics apps and robotics research. Every project starts as an experiment and ends
+            as something I can put in someone's hands.
+          </p>
+          <p class="about__quote">
+            “I don't just write code for models. I design the systems that make models reliable,
+            observable, and useful in the real world.”
+          </p>
+        </div>
+
+        <div class="about__interests" data-reveal>
+          <span class="eyebrow mono">focus_areas</span>
+          <ul>
+            <li><span class="num mono">01</span> Artificial Intelligence</li>
+            <li><span class="num mono">02</span> Machine Learning &amp; Deep Learning</li>
+            <li><span class="num mono">03</span> Large Language Models</li>
+            <li><span class="num mono">04</span> Retrieval-Augmented Generation</li>
+            <li><span class="num mono">05</span> Data Analytics</li>
+            <li><span class="num mono">06</span> Robotics &amp; Intelligent Systems</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stats" data-reveal>
+        <div class="stat">
+          <b class="stat__num" data-count="8.53" data-decimals="2">0.00</b>
+          <span class="stat__label mono">CGPA · B.E. RAI</span>
+        </div>
+        <div class="stat stat--accent">
+          <b class="stat__num" data-count="20" data-suffix="+">0</b>
+          <span class="stat__label mono">Years of engineering PDF data explored · internship</span>
+        </div>
+        <div class="stat">
+          <b class="stat__num" data-count="2" data-suffix=" mo">0</b>
+          <span class="stat__label mono">Bosch India internship</span>
+        </div>
+        <div class="stat">
+          <b class="stat__num" data-count="5" data-suffix="+">0</b>
+          <span class="stat__label mono">AI/ML &amp; software projects</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= SKILLS ============= -->
+    <section class="section" id="skills">
+      <div class="section__head">
+        <span class="eyebrow mono" data-reveal>// 02 — skill_ecosystem</span>
+        <h2 class="section__title" data-reveal>The toolkit, <span class="hl">honestly</span> mapped.</h2>
+        <p class="section__note" data-reveal>Hover a stack to see where it sits. Things still in motion are labelled <span class="tag tag--lav">exploring</span> — because that's the honest version. <span class="now-chip" id="nowChip" aria-hidden="true"></span></p>
+      </div>
+
+      <div class="skills" data-reveal>
+        <div class="skills__tabs" role="tablist" aria-label="Skill categories">
+          <button class="skill-tab is-active magnetic" role="tab" aria-selected="true" data-filter="all" data-cursor="link">All</button>
+          <button class="skill-tab magnetic" role="tab" aria-selected="false" data-filter="lang" data-cursor="link">Languages</button>
+          <button class="skill-tab magnetic" role="tab" aria-selected="false" data-filter="aiml" data-cursor="link">AI / ML</button>
+          <button class="skill-tab magnetic" role="tab" aria-selected="false" data-filter="genai" data-cursor="link">GenAI</button>
+          <button class="skill-tab magnetic" role="tab" aria-selected="false" data-filter="dev" data-cursor="link">Development</button>
+          <button class="skill-tab magnetic" role="tab" aria-selected="false" data-filter="tools" data-cursor="link">Tools</button>
+        </div>
+
+        <div class="skills__legend mono" aria-hidden="true">
+          <span><i class="lv lv--pro"></i> Proficient</span>
+          <span><i class="lv lv--hands"></i> Hands-on</span>
+          <span><i class="lv lv--lav"></i> Exploring</span>
+        </div>
+
+        <ul class="skills__grid" id="skillsGrid">
+          <li class="chip" data-cat="lang" data-level="pro" data-reveal><b>Python</b><span class="tag tag--pro">Proficient</span></li>
+          <li class="chip" data-cat="lang" data-level="pro" data-reveal><b>SQL</b><span class="tag tag--pro">Proficient</span></li>
+          <li class="chip" data-cat="lang" data-level="mid" data-reveal><b>JavaScript</b><span class="tag tag--hands">Hands-on</span></li>
+
+          <li class="chip" data-cat="aiml" data-level="pro" data-reveal><b>Scikit-learn</b><span class="tag tag--pro">Proficient</span></li>
+          <li class="chip" data-cat="aiml" data-level="pro" data-reveal><b>Pandas</b><span class="tag tag--pro">Proficient</span></li>
+          <li class="chip" data-cat="aiml" data-level="pro" data-reveal><b>NumPy</b><span class="tag tag--pro">Proficient</span></li>
+          <li class="chip" data-cat="aiml" data-level="hands" data-reveal><b>TensorFlow</b><span class="tag tag--hands">Hands-on</span></li>
+          <li class="chip" data-cat="aiml" data-level="hands" data-reveal><b>Keras</b><span class="tag tag--hands">Hands-on</span></li>
+          <li class="chip" data-cat="aiml" data-level="lav" data-reveal><b>PyTorch</b><span class="tag tag--lav">Exploring</span></li>
+
+          <li class="chip" data-cat="genai" data-level="hands" data-reveal><b>LLM APIs</b><span class="tag tag--hands">Hands-on</span></li>
+          <li class="chip" data-cat="genai" data-level="hands" data-reveal><b>Prompt Engineering</b><span class="tag tag--hands">Hands-on</span></li>
+          <li class="chip" data-cat="genai" data-level="hands" data-reveal><b>RAG</b><span class="tag tag--hands">Hands-on</span></li>
+          <li class="chip" data-cat="genai" data-level="hands" data-reveal><b>Embeddings</b><span class="tag tag--hands">Hands-on</span></li>
+          <li class="chip" data-cat="genai" data-level="hands" data-reveal><b>Qdrant</b><span class="tag tag--hands">Hands-on</span></li>
+          <li class="chip" data-cat="genai" data-level="lav" data-reveal><b>LangChain</b><span class="tag tag--lav">Exploring</span></li>
+          <li class="chip" data-cat="genai" data-level="lav" data-reveal><b>LangGraph</b><span class="tag tag--lav">Exploring</span></li>
+
+          <li class="chip" data-cat="dev" data-level="pro" data-reveal><b>Streamlit</b><span class="tag tag--pro">Proficient</span></li>
+          <li class="chip" data-cat="dev" data-level="hands" data-reveal><b>FastAPI</b><span class="tag tag--hands">Hands-on</span></li>
+          <li class="chip" data-cat="dev" data-level="hands" data-reveal><b>Gradio</b><span class="tag tag--hands">Hands-on</span></li>
+          <li class="chip" data-cat="dev" data-level="hands" data-reveal><b>Firebase</b><span class="tag tag--hands">Hands-on</span></li>
+          <li class="chip" data-cat="dev" data-level="pro" data-reveal><b>MySQL</b><span class="tag tag--pro">Proficient</span></li>
+          <li class="chip" data-cat="dev" data-level="lav" data-reveal><b>Next.js</b><span class="tag tag--lav">Learning</span></li>
+
+          <li class="chip" data-cat="tools" data-level="pro" data-reveal><b>Git</b><span class="tag tag--pro">Proficient</span></li>
+          <li class="chip" data-cat="tools" data-level="pro" data-reveal><b>GitHub</b><span class="tag tag--pro">Proficient</span></li>
+          <li class="chip" data-cat="tools" data-level="hands" data-reveal><b>OpenTelemetry</b><span class="tag tag--hands">Hands-on</span></li>
+          <li class="chip" data-cat="tools" data-level="hands" data-reveal><b>Langfuse</b><span class="tag tag--hands">Hands-on</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============= PROJECTS ============= -->
+    <section class="section section--projects" id="projects">
+      <div class="section__head">
+        <span class="eyebrow mono" data-reveal>// 03 — selected_work</span>
+        <h2 class="section__title" data-reveal>Things I built, <span class="hl">experiment by experiment</span>.</h2>
+        <p class="section__note" data-reveal>Real systems, real repos. Tap any project to open the case study.</p>
+      </div>
+
+      <div class="bento" id="bento">
+
+        <!-- PROJECT 01 — ObserveAI (featured) -->
+        <article class="proj proj--lg" data-reveal>
+          <div class="proj__visual" aria-hidden="true">
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" class="proj__art">
+              <defs>
+                <linearGradient id="g-obs" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#C7FF4D" stop-opacity=".22"/>
+                  <stop offset="1" stop-color="#B9A4FF" stop-opacity=".1"/>
+                </linearGradient>
+              </defs>
+              <rect width="400" height="260" fill="url(#g-obs)"/>
+              <g stroke="#C7FF4D" stroke-width="1.4" fill="none" opacity=".8">
+                <path d="M0 150 H110 l14 -22 14 44 14 -66 14 88 14 -50 H400" class="wave"/>
+              </g>
+              <g stroke="#B9A4FF" stroke-width="1" opacity=".45">
+                <path d="M0 190 H80 l12 -16 12 30 12 -44 12 58 12 -32 H160"/>
+                <path d="M240 120 h40 l8 -10 8 18 8 -26 8 34 8 -20 h80"/>
+              </g>
+              <g fill="#C7FF4D">
+                <circle cx="110" cy="150" r="4"/><circle cx="138" cy="192" r="4"/><circle cx="166" cy="128" r="4"/>
+                <circle cx="240" cy="120" r="4"/><circle cx="288" cy="120" r="4"/>
+              </g>
+              <g fill="none" stroke="#B9A4FF" stroke-width="1" opacity=".7">
+                <circle cx="110" cy="150" r="26" class="ping"/>
+                <circle cx="288" cy="120" r="26" class="ping ping--2"/>
+              </g>
+              <text x="18" y="34" fill="#B9A4FF" opacity=".7" font-family="JetBrains Mono" font-size="11">trace ▸ langfuse</text>
+              <text x="382" y="238" fill="#C7FF4D" opacity=".7" font-family="JetBrains Mono" font-size="11" text-anchor="end">otel ▸ spans</text>
+            </svg>
+          </div>
+          <div class="proj__body">
+            <div class="proj__top">
+              <span class="proj__num mono">PROJECT 01</span>
+              <span class="proj__tag mono">LLM Observability</span>
+            </div>
+            <h3 class="proj__title">ObserveAI</h3>
+            <p class="proj__pitch">LLM Observability Platform — when a RAG answer goes wrong, you can finally see <em>why</em>.</p>
+            <div class="proj__chips mono">Python · OpenTelemetry · Langfuse · RAG · LLM APIs</div>
+            <button class="proj__toggle mono" aria-expanded="false" data-case="c1" data-cursor="link">
+              View case study <span class="arr"></span>
+            </button>
+            <div class="case" id="c1" aria-hidden="true">
+              <div class="case__inner">
+                <div class="case__col">
+                  <span class="case__label mono">problem</span>
+                  <p>LLM-powered RAG applications can fail silently — wrong retrieval, hallucinated answers, latency spikes — with no way to trace what happened inside the pipeline.</p>
+                </div>
+                <div class="case__col">
+                  <span class="case__label mono">approach</span>
+                  <ul>
+                    <li>End-to-end tracing of RAG pipelines with <strong>OpenTelemetry</strong> instrumentation</li>
+                    <li><strong>Langfuse</strong>-backed evaluation, monitoring and trace dashboards</li>
+                    <li>Structured spans across retrieval, prompt, and response stages</li>
+                    <li>Latency, token usage and failure-path analytics for production LLM apps</li>
+                  </ul>
+                </div>
+                <div class="case__arch mono" aria-hidden="true">
+                  <span class="case__label">architecture</span>
+                  <svg viewBox="0 0 460 92" class="arch-svg">
+                    <g font-family="JetBrains Mono" font-size="10" fill="#F2F3F5">
+                      <rect x="2" y="30" width="92" height="34" rx="6" fill="none" stroke="#C7FF4D" opacity=".7"/><text x="50" y="52" text-anchor="middle">LLM App</text>
+                      <rect x="122" y="30" width="92" height="34" rx="6" fill="none" stroke="#F2F3F5" opacity=".5"/><text x="170" y="52" text-anchor="middle">OTel Traces</text>
+                      <rect x="242" y="30" width="92" height="34" rx="6" fill="none" stroke="#B9A4FF" opacity=".8"/><text x="290" y="52" text-anchor="middle">Langfuse</text>
+                      <rect x="362" y="30" width="96" height="34" rx="6" fill="none" stroke="#C7FF4D" opacity=".7"/><text x="412" y="52" text-anchor="middle">Dashboard</text>
+                      <path d="M96 47 H118 M216 47 H238 M336 47 H360" stroke="#C7FF4D" stroke-width="1.4" marker-end="url(#ah)"/>
+                      <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#C7FF4D"/></marker></defs>
+                    </g>
+                  </svg>
+                </div>
+                <div class="case__links">
+                  <a class="btn btn--solid btn--sm magnetic" href="https://github.com/dhanyaa07/ObserveAI-LLM-Observability-Platform" target="_blank" rel="noopener" data-cursor="link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+                    Code on GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 02 — CloudSpend -->
+        <article class="proj" data-reveal>
+          <div class="proj__visual" aria-hidden="true">
+            <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" class="proj__art">
+              <rect width="400" height="200" fill="#B9A4FF" opacity=".07"/>
+              <g stroke="#B9A4FF" stroke-width="1" opacity=".35">
+                <path d="M0 150 H400 M0 110 H400 M0 70 H400"/>
+              </g>
+              <g>
+                <rect x="34" y="104" width="34" height="46" fill="#C7FF4D" opacity=".85" rx="3"/>
+                <rect x="82" y="82" width="34" height="68" fill="#C7FF4D" opacity=".65" rx="3"/>
+                <rect x="130" y="58" width="34" height="92" fill="#C7FF4D" opacity=".85" rx="3"/>
+                <rect x="178" y="96" width="34" height="54" fill="#B9A4FF" opacity=".75" rx="3"/>
+                <rect x="226" y="70" width="34" height="80" fill="#C7FF4D" opacity=".5" rx="3"/>
+                <rect x="274" y="110" width="34" height="40" fill="#B9A4FF" opacity=".55" rx="3"/>
+                <path d="M40 96 l52 -16 l44 22 l52 -40 l50 26 l52 -22" stroke="#C7FF4D" stroke-width="2" fill="none" opacity=".9"/>
+                <circle cx="138" cy="76" r="4" fill="#0B0D0F"/>
+              </g>
+              <text x="18" y="30" fill="#C7FF4D" opacity=".7" font-family="JetBrains Mono" font-size="11">spend · analytics</text>
+            </svg>
+          </div>
+          <div class="proj__body">
+            <div class="proj__top">
+              <span class="proj__num mono">PROJECT 02</span>
+              <span class="proj__tag mono">AI Finance</span>
+            </div>
+            <h3 class="proj__title">CloudSpend</h3>
+            <p class="proj__pitch">AI-powered expense tracker — budgets, analytics, alerts, and an AI financial assistant in one place.</p>
+            <div class="proj__chips mono">Python · Firebase · JavaScript · LLM APIs</div>
+            <button class="proj__toggle mono" aria-expanded="false" data-case="c2" data-cursor="link">
+              View case study <span class="arr"></span>
+            </button>
+            <div class="case" id="c2" aria-hidden="true">
+              <div class="case__inner">
+                <div class="case__col">
+                  <span class="case__label mono">problem</span>
+                  <p>Personal expenses scatter across apps — tracking budgets manually gets messy, and there's no one to ask what the numbers actually mean.</p>
+                </div>
+                <div class="case__col">
+                  <span class="case__label mono">approach</span>
+                  <ul>
+                    <li><strong>Firebase</strong> authentication and cloud-backed expense records</li>
+                    <li>Budgets with threshold <strong>alerts</strong> and interactive analytics/visualizations</li>
+                    <li>Automatic expense categorization</li>
+                    <li>AI financial assistant that answers questions about your spending</li>
+                  </ul>
+                </div>
+                <div class="case__links">
+                  <a class="btn btn--solid btn--sm magnetic" href="https://github.com/dhanyaa07/CloudSpend-Expense-Tracker" target="_blank" rel="noopener" data-cursor="link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+                    Code on GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 03 — FocusBuddy -->
+        <article class="proj" data-reveal>
+          <div class="proj__visual" aria-hidden="true">
+            <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" class="proj__art">
+              <rect width="400" height="200" fill="#C7FF4D" opacity=".05"/>
+              <g fill="none" stroke="#B9A4FF" stroke-width="1" opacity=".5">
+                <polygon points="200,30 330,95 286,200 114,200 70,95"/>
+                <polygon points="200,55 305,105 275,180 125,180 95,105"/>
+                <polygon points="200,80 280,115 262,160 138,160 120,115"/>
+                <path d="M200 30 V200 M70 95 H330" stroke-dasharray="3 6" opacity=".4"/>
+              </g>
+              <circle cx="200" cy="120" r="34" fill="none" stroke="#C7FF4D" stroke-width="1.6" class="ping"/>
+              <circle cx="200" cy="120" r="7" fill="#C7FF4D"/>
+              <circle cx="330" cy="95" r="4" fill="#B9A4FF"/><circle cx="114" cy="200" r="4" fill="#B9A4FF"/>
+              <circle cx="70" cy="95" r="4" fill="#B9A4FF"/><circle cx="286" cy="200" r="4" fill="#B9A4FF"/>
+              <text x="18" y="30" fill="#B9A4FF" opacity=".7" font-family="JetBrains Mono" font-size="11">attention · radar</text>
+            </svg>
+          </div>
+          <div class="proj__body">
+            <div class="proj__top">
+              <span class="proj__num mono">PROJECT 03</span>
+              <span class="proj__tag mono">AI Product</span>
+            </div>
+            <h3 class="proj__title">FocusBuddy</h3>
+            <p class="proj__pitch">AI-based child attention &amp; productivity platform — attention games, routines, assessments, and dashboards.</p>
+            <div class="proj__chips mono">AI/ML · Attention Games · Assessments · Dashboards</div>
+            <button class="proj__toggle mono" aria-expanded="false" data-case="c3" data-cursor="link">
+              View case study <span class="arr"></span>
+            </button>
+            <div class="case" id="c3" aria-hidden="true">
+              <div class="case__inner">
+                <div class="case__col">
+                  <span class="case__label mono">problem</span>
+                  <p>Building attention and healthy routines needs more than a to-do list — it needs play, structure, measurable assessment, and a way for caregivers to see progress.</p>
+                </div>
+                <div class="case__col">
+                  <span class="case__label mono">approach</span>
+                  <ul>
+                    <li>Gamified <strong>attention games</strong> to train focus in short, structured sessions</li>
+                    <li>Structured daily routines with progress tracking</li>
+                    <li>Assessment flows to capture attention metrics</li>
+                    <li>Parent &amp; therapist dashboards to review results</li>
+                  </ul>
+                </div>
+                <div class="case__links">
+                  <a class="btn btn--line btn--sm magnetic" href="https://github.com/dhanyaa07" target="_blank" rel="noopener" data-cursor="link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+                    More on GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 04 — MedVision AI -->
+        <article class="proj" data-reveal>
+          <div class="proj__visual" aria-hidden="true">
+            <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" class="proj__art">
+              <rect width="400" height="200" fill="#B9A4FF" opacity=".06"/>
+              <g stroke="#C7FF4D" stroke-width="1" opacity=".4">
+                <path d="M0 100 H400 M200 0 V200 M0 50 H400 M0 150 H400 M100 0 V200 M300 0 V200"/>
+              </g>
+              <circle cx="200" cy="100" r="58" fill="none" stroke="#C7FF4D" stroke-width="1.6" opacity=".85" class="ping"/>
+              <circle cx="200" cy="100" r="40" fill="none" stroke="#B9A4FF" stroke-width="1.4" opacity=".7"/>
+              <circle cx="200" cy="100" r="22" fill="#C7FF4D" opacity=".25"/>
+              <circle cx="200" cy="100" r="6" fill="#C7FF4D"/>
+              <g stroke="#B9A4FF" stroke-width="1.4" opacity=".8" fill="none">
+                <path d="M142 100 h16 M242 100 h16 M200 42 v16 M200 142 v16"/>
+              </g>
+              <text x="18" y="30" fill="#C7FF4D" opacity=".7" font-family="JetBrains Mono" font-size="11">mri · ct · scan</text>
+            </svg>
+          </div>
+          <div class="proj__body">
+            <div class="proj__top">
+              <span class="proj__num mono">PROJECT 04</span>
+              <span class="proj__tag mono">Medical Imaging AI</span>
+            </div>
+            <h3 class="proj__title">MedVision AI</h3>
+            <p class="proj__pitch">Medical image intelligence — exploring medical imaging and MRI/CT-based report generation.</p>
+            <div class="proj__chips mono">Deep Learning · Medical Imaging · Report Generation</div>
+            <button class="proj__toggle mono" aria-expanded="false" data-case="c4" data-cursor="link">
+              View case study <span class="arr"></span>
+            </button>
+            <div class="case" id="c4" aria-hidden="true">
+              <div class="case__inner">
+                <div class="case__col">
+                  <span class="case__label mono">problem</span>
+                  <p>Medical imaging generates huge volumes of scans — extracting structured intelligence and turning it into readable reports is a bottleneck worth attacking with AI.</p>
+                </div>
+                <div class="case__col">
+                  <span class="case__label mono">approach</span>
+                  <ul>
+                    <li>Medical imaging pipeline for MRI / CT inputs</li>
+                    <li>Deep-learning-based analysis of scan data</li>
+                    <li>Experimentation with automated <strong>report generation</strong> from imaging inputs</li>
+                  </ul>
+                </div>
+                <div class="case__links">
+                  <a class="btn btn--solid btn--sm magnetic" href="https://github.com/dhanyaa07/MEDVISION-AI" target="_blank" rel="noopener" data-cursor="link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+                    Code on GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 05 — Brain Tumor Detection -->
+        <article class="proj" data-reveal>
+          <div class="proj__visual" aria-hidden="true">
+            <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" class="proj__art">
+              <rect width="400" height="200" fill="#C7FF4D" opacity=".04"/>
+              <g>
+                <g stroke="#B9A4FF" stroke-width="1" opacity=".35">
+                  <path d="M0 50 H400 M0 100 H400 M0 150 H400 M100 0 V200 M200 0 V200 M300 0 V200"/>
+                </g>
+                <g>
+                  <rect x="120" y="60" width="18" height="18" fill="#B9A4FF" opacity=".25"/><rect x="156" y="52" width="18" height="18" fill="#B9A4FF" opacity=".3"/>
+                  <rect x="180" y="56" width="18" height="18" fill="#B9A4FF" opacity=".3"/><rect x="208" y="60" width="18" height="18" fill="#B9A4FF" opacity=".25"/>
+                  <rect x="138" y="86" width="18" height="18" fill="#B9A4FF" opacity=".3"/><rect x="172" y="82" width="18" height="18" fill="#B9A4FF" opacity=".3"/>
+                  <rect x="200" y="88" width="18" height="18" fill="#B9A4FF" opacity=".25"/>
+                  <rect x="150" y="112" width="18" height="18" fill="#B9A4FF" opacity=".25"/><rect x="186" y="110" width="18" height="18" fill="#B9A4FF" opacity=".3"/>
+                </g>
+                <rect x="160" y="70" width="60" height="60" fill="none" stroke="#C7FF4D" stroke-width="1.6" class="ping"/>
+                <rect x="152" y="62" width="76" height="76" fill="none" stroke="#C7FF4D" stroke-width="1" opacity=".5"/>
+              </g>
+              <text x="18" y="30" fill="#C7FF4D" opacity=".7" font-family="JetBrains Mono" font-size="11">cnn · conv-layers</text>
+            </svg>
+          </div>
+          <div class="proj__body">
+            <div class="proj__top">
+              <span class="proj__num mono">PROJECT 05</span>
+              <span class="proj__tag mono">Deep Learning</span>
+            </div>
+            <h3 class="proj__title">Brain Tumor Detection</h3>
+            <p class="proj__pitch">CNN-based brain tumor classification — automating detection from MRI scans with ~82% accuracy.</p>
+            <div class="proj__chips mono">Python · CNN · TensorFlow / Keras · MRI</div>
+            <button class="proj__toggle mono" aria-expanded="false" data-case="c5" data-cursor="link">
+              View case study <span class="arr"></span>
+            </button>
+            <div class="case" id="c5" aria-hidden="true">
+              <div class="case__inner">
+                <div class="case__col">
+                  <span class="case__label mono">problem</span>
+                  <p>Manual analysis of brain MRI scans is time-consuming — a trained model can flag likely tumor regions consistently and at scale.</p>
+                </div>
+                <div class="case__col">
+                  <span class="case__label mono">approach</span>
+                  <ul>
+                    <li>CNN architecture for brain MRI classification</li>
+                    <li>Image preprocessing and augmentation pipeline</li>
+                    <li>Training, validation and evaluation workflow</li>
+                    <li>Achieved approximately <strong>82% classification accuracy</strong></li>
+                  </ul>
+                </div>
+                <div class="case__links">
+                  <a class="btn btn--solid btn--sm magnetic" href="https://github.com/dhanyaa07/brain-tumor" target="_blank" rel="noopener" data-cursor="link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+                    Code on GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 06 — Intelligent Digital Twin -->
+        <article class="proj" data-reveal>
+          <div class="proj__visual" aria-hidden="true">
+            <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" class="proj__art">
+              <rect width="400" height="200" fill="#B9A4FF" opacity=".06"/>
+              <g stroke="#C7FF4D" stroke-width="1.2" opacity=".55" fill="none">
+                <rect x="40" y="40" width="120" height="80" rx="8"/>
+                <rect x="240" y="80" width="120" height="80" rx="8" stroke="#B9A4FF"/>
+                <path d="M160 80 H236 M280 120 V60"/>
+              </g>
+              <g fill="#C7FF4D"><circle cx="100" cy="60" r="5"/><circle cx="140" cy="100" r="5"/><circle cx="280" cy="100" r="5"/><circle cx="320" cy="120" r="5"/></g>
+              <g fill="#B9A4FF"><circle cx="80" cy="110" r="4"/><circle cx="120" cy="50" r="4"/><circle cx="300" cy="140" r="4"/></g>
+              <circle cx="280" cy="100" r="16" fill="none" stroke="#C7FF4D" stroke-width="1.4" class="ping"/>
+              <text x="52" y="138" fill="#C7FF4D" opacity=".75" font-family="JetBrains Mono" font-size="10">gazebo sim</text>
+              <text x="252" y="178" fill="#B9A4FF" opacity=".75" font-family="JetBrains Mono" font-size="10">digital twin</text>
+            </svg>
+          </div>
+          <div class="proj__body">
+            <div class="proj__top">
+              <span class="proj__num mono">PROJECT 06</span>
+              <span class="proj__tag mono">Robotics Research</span>
+            </div>
+            <h3 class="proj__title">Intelligent Digital Twin</h3>
+            <p class="proj__pitch">Sensor analytics using a ROS-based agentic digital twin for predictive maintenance — ~93% model accuracy.</p>
+            <div class="proj__chips mono">ROS2 · Gazebo · Python · Random Forest</div>
+            <button class="proj__toggle mono" aria-expanded="false" data-case="c6" data-cursor="link">
+              View case study <span class="arr"></span>
+            </button>
+            <div class="case" id="c6" aria-hidden="true">
+              <div class="case__inner">
+                <div class="case__col">
+                  <span class="case__label mono">problem</span>
+                  <p>Predicting equipment failures before they happen requires a live, sensor-driven model of the physical system — a digital twin.</p>
+                </div>
+                <div class="case__col">
+                  <span class="case__label mono">approach</span>
+                  <ul>
+                    <li><strong>ROS2</strong>-based agentic digital twin architecture</li>
+                    <li>Simulated sensor environment built in <strong>Gazebo</strong></li>
+                    <li>Sensor analytics pipeline in <strong>Python</strong></li>
+                    <li><strong>Random Forest</strong> models for predictive maintenance — approximately <strong>93% accuracy</strong></li>
+                  </ul>
+                </div>
+                <div class="case__links">
+                  <a class="btn btn--line btn--sm magnetic" href="https://github.com/dhanyaa07" target="_blank" rel="noopener" data-cursor="link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+                    More on GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 07 — Vehicle Service Management -->
+        <article class="proj" data-reveal>
+          <div class="proj__visual" aria-hidden="true">
+            <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" class="proj__art">
+              <rect width="400" height="200" fill="#C7FF4D" opacity=".04"/>
+              <g stroke="#B9A4FF" stroke-width="1" opacity=".4" fill="none">
+                <rect x="40" y="30" width="320" height="140" rx="10"/>
+                <path d="M40 62 H360"/>
+              </g>
+              <g fill="none" stroke="#C7FF4D" stroke-width="1.6" opacity=".85">
+                <path d="M90 120 c0 -14 12 -22 34 -22 h120 c22 0 34 8 34 22 v22 h-190 v-22Z"/>
+                <circle cx="120" cy="150" r="10"/><circle cx="250" cy="150" r="10"/>
+              </g>
+              <g stroke="#B9A4FF" stroke-width="1.4" opacity=".8">
+                <path d="M70 96 h70 M210 96 h120 M70 112 h130"/>
+              </g>
+              <circle cx="330" cy="46" r="4" fill="#C7FF4D" class="ping"/>
+              <text x="58" y="52" fill="#B9A4FF" opacity=".8" font-family="JetBrains Mono" font-size="10">service · records</text>
+            </svg>
+          </div>
+          <div class="proj__body">
+            <div class="proj__top">
+              <span class="proj__num mono">PROJECT 07</span>
+              <span class="proj__tag mono">Systems</span>
+            </div>
+            <h3 class="proj__title">Vehicle Service Management System</h3>
+            <p class="proj__pitch">A complete vehicle service management system — records, workflows, and persistence, built desktop-first.</p>
+            <div class="proj__chips mono">Python · Tkinter · MySQL / SQLite</div>
+            <button class="proj__toggle mono" aria-expanded="false" data-case="c7" data-cursor="link">
+              View case study <span class="arr"></span>
+            </button>
+            <div class="case" id="c7" aria-hidden="true">
+              <div class="case__inner">
+                <div class="case__col">
+                  <span class="case__label mono">problem</span>
+                  <p>Vehicle service operations need dependable record-keeping — tracking jobs, parts, and customer history without scattered spreadsheets.</p>
+                </div>
+                <div class="case__col">
+                  <span class="case__label mono">approach</span>
+                  <ul>
+                    <li>Desktop application built with <strong>Python</strong> and <strong>Tkinter</strong></li>
+                    <li>Structured data storage with <strong>MySQL / SQLite</strong></li>
+                    <li>Full service-record management workflows</li>
+                  </ul>
+                </div>
+                <div class="case__links">
+                  <a class="btn btn--solid btn--sm magnetic" href="https://github.com/dhanyaa07/Vehicle-Service-Management-System" target="_blank" rel="noopener" data-cursor="link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+                    Code on GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============= EXPERIENCE ============= -->
+    <section class="section" id="experience">
+      <div class="section__head">
+        <span class="eyebrow mono" data-reveal>// 04 — experience</span>
+        <h2 class="section__title" data-reveal>Where the <span class="hl">experiments</span> happened.</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline__line" aria-hidden="true"><i></i></div>
+
+        <div class="t-item" data-reveal>
+          <div class="t-dot" aria-hidden="true"></div>
+          <div class="t-card">
+            <div class="t-card__top">
+              <span class="t-period mono">INTERNSHIP · 2 MONTHS</span>
+              <span class="t-org mono">BOSCH INDIA</span>
+            </div>
+            <h3 class="t-role">Data-Driven Decision Making Intern</h3>
+            <ul>
+              <li>Developed a <strong>Streamlit</strong>-based application for data-driven decision making.</li>
+              <li>Extracted and processed engineering <strong>PDF data spanning approximately 20 years</strong>.</li>
+              <li>Worked with <strong>Python, pdfplumber, Pandas</strong>, and <strong>OpenPyXL</strong>.</li>
+              <li>Created an <strong>Excel-backed chatbot</strong> for querying structured engineering information.</li>
+            </ul>
+            <a class="t-link mono" href="https://github.com/dhanyaa07/INTELLIGENT-APPLICATION-FOR-DATA-DRIVEN-DECISION-MAKING" target="_blank" rel="noopener" data-cursor="link">
+              View project repo <span>↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="t-item" data-reveal>
+          <div class="t-dot" aria-hidden="true"></div>
+          <div class="t-card">
+            <div class="t-card__top">
+              <span class="t-period mono">RESEARCH EXPERIENCE</span>
+              <span class="t-org mono">BHARAT ELECTRONICS LIMITED (BEL)</span>
+            </div>
+            <h3 class="t-role">AI/ML Research Experience</h3>
+            <ul>
+              <li>Explored <strong>transformer-based document summarization</strong>.</li>
+              <li>Experimented with <strong>T5, Pegasus, BART, LED</strong>, and <strong>Donut</strong>.</li>
+              <li>Worked on <strong>defence document summarization</strong>.</li>
+              <li>Improved summarization performance through systematic experimentation.</li>
+            </ul>
+            <a class="t-link mono" href="https://github.com/dhanyaa07/text-summarization" target="_blank" rel="noopener" data-cursor="link">
+              View project repo <span>↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="t-item" data-reveal>
+          <div class="t-dot" aria-hidden="true"></div>
+          <div class="t-card">
+            <div class="t-card__top">
+              <span class="t-period mono">AI/ML · BACKEND DEVELOPMENT</span>
+              <span class="t-org mono">EDUCAI(T) CHARITABLE TRUST</span>
+            </div>
+            <h3 class="t-role">AI/ML &amp; Backend Development</h3>
+            <ul>
+              <li>Worked on <strong>scholarship portal development</strong>.</li>
+              <li>Explored <strong>OCR-based document extraction and verification</strong>.</li>
+              <li>Implemented <strong>backend and database</strong> functionality.</li>
+            </ul>
+            <a class="t-link mono" href="https://github.com/dhanyaa07/IntelliDoc-AI" target="_blank" rel="noopener" data-cursor="link">
+              View project repo <span>↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= RESEARCH & ACHIEVEMENTS ============= -->
+    <section class="section" id="research">
+      <div class="section__head">
+        <span class="eyebrow mono" data-reveal>// 05 — research_&amp;_achievements</span>
+        <h2 class="section__title" data-reveal>Research, <span class="hl">ranks</span>, and responsibility.</h2>
+      </div>
+
+      <div class="research__grid">
+        <article class="research-card" data-reveal>
+          <span class="eyebrow mono">featured_research</span>
+          <h3 class="research-card__title">ROS-Based Agentic Digital Twin for Predictive Maintenance</h3>
+          <p>
+            A research project building a <strong>ROS2</strong>-based agentic digital twin that mirrors a physical
+            system in <strong>Gazebo</strong>, streams sensor analytics through a <strong>Python</strong> pipeline,
+            and applies <strong>Random Forest</strong> models to predict failures before they occur —
+            achieving approximately <strong>93% model accuracy</strong>.
+          </p>
+          <div class="research-card__flow mono" aria-hidden="true">
+            <span>ROS2</span><i>→</i><span>Gazebo sim</span><i>→</i><span>Sensor analytics</span><i>→</i><span>Random Forest</span><i>→</i><span class="hl">93% accuracy</span>
+          </div>
+          <div class="research-card__tags mono">ROS2 · Gazebo · Python · Random Forest · Predictive Maintenance</div>
+        </article>
+
+        <div class="achievements" data-reveal>
+          <span class="eyebrow mono">achievements</span>
+          <ol>
+            <li><span class="ach__num mono">01</span><div><b>SSLC State 6th Rank</b><span>State-level academic recognition.</span></div></li>
+            <li><span class="ach__num mono">02</span><div><b>National Mathematics &amp; Kannada Olympiad</b><span>Recognition in national-level Olympiad assessments.</span></div></li>
+            <li><span class="ach__num mono">03</span><div><b>RoboCell BIT — Student Welfare &amp; Skill Development Head</b><span>Leading student welfare and skill-development initiatives.</span></div></li>
+            <li><span class="ach__num mono">04</span><div><b>Rotaract Club of Golden Rock — Director, Area of Focus</b><span>Directing service initiatives under a defined area of focus.</span></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= BEYOND THE CODE ============= -->
+    <section class="section section--beyond" id="beyond">
+      <div class="section__head">
+        <span class="eyebrow mono" data-reveal>// 06 — beyond_the_code</span>
+        <h2 class="section__title" data-reveal>The human <span class="hl">operating system</span>.</h2>
+      </div>
+
+      <div class="beyond__grid">
+        <p class="beyond__lead" data-reveal>
+          The best models come from people who stay curious off the clock. When the code compiles and the
+          experiments finish, this is where I recharge — and where the creative instincts behind my work get
+          their fuel.
+        </p>
+
+        <div class="beyond__tiles">
+          <div class="beyond-tile beyond-tile--1" data-reveal>
+            <div class="beyond-tile__art" aria-hidden="true"></div>
+            <span class="mono">// travelling</span>
+            <b>Exploring new places</b>
+          </div>
+          <div class="beyond-tile beyond-tile--2" data-reveal>
+            <div class="beyond-tile__art" aria-hidden="true"></div>
+            <span class="mono">// outdoors</span>
+            <b>Travel &amp; trekking</b>
+          </div>
+          <div class="beyond-tile beyond-tile--3" data-reveal>
+            <div class="beyond-tile__art" aria-hidden="true"></div>
+            <span class="mono">// through_the_lens</span>
+            <b>Photography</b>
+          </div>
+          <div class="beyond-tile beyond-tile--4" data-reveal>
+            <div class="beyond-tile__art" aria-hidden="true"></div>
+            <span class="mono">// designing</span>
+            <b>Creative design</b>
+          </div>
+          <div class="beyond-tile beyond-tile--5" data-reveal>
+            <div class="beyond-tile__art" aria-hidden="true"></div>
+            <span class="mono">// always_learning</span>
+            <b>Learning new technologies</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= CONTACT ============= -->
+    <section class="section section--contact" id="contact">
+      <div class="contact__inner">
+        <span class="eyebrow mono" data-reveal>// 07 — contact</span>
+        <h2 class="contact__title" data-reveal>
+          Have an interesting problem?<br />
+          Let's build something <span class="hl">intelligent</span>.
+        </h2>
+        <p class="contact__sub" data-reveal>
+          Final-year AI/ML engineer open to opportunities in applied AI, LLM applications, data, and intelligent systems.
+          If your team is building something ambitious, I'd love to talk.
+        </p>
+
+        <div class="contact__cta" data-reveal>
+          <a class="btn btn--solid btn--xl magnetic" href="/cdn-cgi/l/email-protection#cbafa3aaa5b2aab8a3b9aeaefefcf88baca6aaa2a7e5a8a4a6" data-cursor="link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <span class="__cf_email__" data-cfemail="92f6faf3fcebf3e1fae0f7f7a7a5a1d2f5fff3fbfebcf1fdff">[email&#160;protected]</span>
+          </a>
+          <a class="btn btn--ghost btn--xl magnetic" href="https://www.linkedin.com/in/dhanyashree-n-0b2b72294/" target="_blank" rel="noopener" data-cursor="link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.74v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.76V1.74C24 .78 23.2 0 22.22 0Z"/></svg>
+            LinkedIn
+          </a>
+          <a class="btn btn--ghost btn--xl magnetic" href="https://github.com/dhanyaa07" target="_blank" rel="noopener" data-cursor="link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+            GitHub
+          </a>
+        </div>
+
+        <div class="contact__terminal mono" data-reveal aria-hidden="true">
+          <span class="t-prompt">$</span> dhanyashree --run --role ai_engineer --status <b class="hl">available</b>
+          <span class="t-cursor">_</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============= FOOTER ============= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="#top" class="nav__logo" data-cursor="link">
+          <svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="4" fill="var(--lime)"/>
+            <circle cx="7" cy="8" r="2.4" fill="var(--lav)"/><circle cx="25" cy="9" r="2.4" fill="var(--lav)"/>
+            <circle cx="8" cy="24" r="2.4" fill="var(--lav)"/><circle cx="24" cy="23" r="2.4" fill="var(--lav)"/>
+            <path d="M16 16 7 8M16 16 25 9M16 16 8 24M16 16 24 23" stroke="var(--lime)" stroke-width="1.1" opacity=".5"/>
+          </svg>
+          <span class="mono">dhanyashree<em>.</em>n</span>
+        </a>
+        <p class="footer__tag">AI / ML Engineer · Data · LLMs · Intelligent Systems — Bangalore, India.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#about" data-cursor="link">About</a>
+        <a href="#skills" data-cursor="link">Skills</a>
+        <a href="#projects" data-cursor="link">Projects</a>
+        <a href="#experience" data-cursor="link">Experience</a>
+        <a href="#research" data-cursor="link">Research</a>
+        <a href="#contact" data-cursor="link">Contact</a>
+      </nav>
+      <div class="footer__bottom mono">
+        <span>© <span id="year">2026</span> Dhanyashree N · Designed &amp; built with curiosity <span class="ver-tag mono">v2026.12 · no framework, just intent</span></span>
+        <a href="#top" data-cursor="link">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="script.js"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6f63a890c6e165f',t:'MTc5ODE4NDc1MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6f63a890c6e165f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
